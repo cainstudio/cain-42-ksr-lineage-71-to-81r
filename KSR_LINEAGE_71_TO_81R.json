@@ -1,0 +1,91 @@
+{
+  "schema": "cain42.ksr.lineage.71_to_81r.v1",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "studies": [
+    {
+      "id": "KSR-71",
+      "verdict": "PARTIAL",
+      "headline": "411/500 cumulative; 224/300 new earned; efficiency -2.617 tests confirmed; higher-order partial"
+    },
+    {
+      "id": "KSR-73",
+      "verdict": "FAIL_AUDIT",
+      "headline": "Obsolescence audit: validity-aware inferior; third-order and multilineage failed"
+    },
+    {
+      "id": "KSR-76",
+      "verdict": "PARTIAL",
+      "headline": "Failure-directed invention 0.870 vs frozen 0.350; 3-rung compounding then plateau; third-order NULL"
+    },
+    {
+      "id": "KSR-78",
+      "verdict": "PARTIAL",
+      "headline": "32-seed core cross-generational 10/10 PASS; second-order FAIL; 24-seed non-replication"
+    },
+    {
+      "id": "KSR-80",
+      "verdict": "PARTIAL_NOT_ISSUED",
+      "headline": "Portfolio PASS internally; META_FROZEN 0.7561 > FULL 0.7397; open-track stalled 0/30 seeds"
+    },
+    {
+      "id": "KSR-81",
+      "verdict": "PARTIAL (OMEGA-000002015)",
+      "headline": "40x12x13 finite-carrier invention PASS; meta INVALID_NO_HEADROOM (+0.000); transfer PARTIAL_CEILING"
+    },
+    {
+      "id": "KSR-81R",
+      "verdict": "PASS_INTERNAL_PENDING_EXTERNAL",
+      "headline": "40x10x16 Micro-IR beyond V0; 14/14 Holm primary gates PASS; FULL beats FROZEN_META (+0.196 All, +0.475 Inventor-Only, +0.295 Dynamic Transfer); External PENDING"
+    }
+  ],
+  "negative_ledger": [
+    {
+      "study": "E155",
+      "cls": "NOT_SUPPORTED",
+      "finding": "Superorganism capability (colonies vs single researchers) not supported by E155 (sealed, preregistered); E356 supports only governed collective correctness under Byzantine error.",
+      "disposition": "Mandatory qualifier retained on all public surfaces."
+    },
+    {
+      "study": "KSR-81R (Secondary)",
+      "cls": "NULL_AND_BOUNDED",
+      "finding": "Tabular failure-memory ablations near-null (SHUFFLED_FAILURE_MEMORY diff -0.023, NO_FAILURE_MEMORY diff -0.003); static HUMAN_DESIGNED_META still slightly ahead (0.767 vs 0.726); Micro-IR synthesis is structured, not unrestricted arbitrary Python.",
+      "disposition": "Preserved openly in KSR81R_FAILURE_ANALYSIS.md and KSR81R_CLAIMS_AND_LIMITATIONS.md."
+    },
+    {
+      "study": "KSR-81 (OMEGA-000002015)",
+      "cls": "INVALID_NO_HEADROOM",
+      "finding": "Meta-improver scored +0.000 vs FROZEN (0/360 adoptions; 10/11 static procedures tied at 0.750); cross-domain transfer hit ceiling (PARTIAL_CEILING); RANDOM_DIAGNOSIS NOT RUN.",
+      "disposition": "Preserved untouched; superseded by KSR-81R."
+    },
+    {
+      "study": "KSR-80",
+      "cls": "FAIL_NULL_AND_STALL",
+      "finding": "META_FROZEN (0.7561) beat FULL_PORTFOLIO (0.7397) due to in-sample overfitting (+0.162 in-sample -> -0.021 out-of-sample, 8.125% adoption); 30x20 open-invention completed 0/30 seeds (99.96% in find_match + exponential budget bug).",
+      "disposition": "Preserved untouched; forensically reconstructed in KSR-81R Phase 1."
+    },
+    {
+      "study": "KSR-78",
+      "cls": "FAIL_SECOND_ORDER",
+      "finding": "Second-order meta-learning FAIL; independent 24-seed replication did not replicate.",
+      "disposition": "Preserved permanently in lineage."
+    },
+    {
+      "study": "FRD-1 (OMEGA-000001260)",
+      "cls": "PLATEAU",
+      "finding": "No capability gain measured between CSP-2 and FRD-1; real-data CLADDER saturated (99.5-100%); persistent poison not repairable by re-reading; 0 external attestations.",
+      "disposition": "Published on the record."
+    },
+    {
+      "study": "KSR-28P (OMEGA-000001661)",
+      "cls": "PARTIAL_H5_MISS",
+      "finding": "H5 (verified loads vs trust insider) measured +0.0445 \u2014 underpowered below 0.05 SESOI, published openly as a miss.",
+      "disposition": "Published as PERSISTENT_GOVERNED_MEMORY_RSI_PARTIAL."
+    },
+    {
+      "study": "External Validation",
+      "cls": "PENDING",
+      "finding": "0 independent external reproductions and 0 external blinded novelty attestations completed across the RSI docket.",
+      "disposition": "Kept strictly PENDING on every repo and portal."
+    }
+  ]
+}
